@@ -1,0 +1,24 @@
+services:
+  loide-pwa:
+    container_name: loide-pwa
+    image: loide-pwa:latest
+    ports:
+      - "9000:9000"
+    volumes:
+      - ./LoIDE-PWA/config/server/:/app/config
+    environment:
+      - LOIDE_API_SERVER=localhost:8084
+  loide-api:
+    container_name: loide-api
+    image: loide-api:latest
+    network_mode: host
+    volumes:
+      - ./LoIDE-API-Server/config/:/app/config
+  python-ese:
+    container_name: python-ese
+    image: python-ese:latest
+    privileged: true
+    network_mode: host
+    volumes:
+      - ./executables:/executables
+      - ./PythonESE/config_files:/app/config

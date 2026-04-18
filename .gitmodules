@@ -1,0 +1,9 @@
+[submodule "PythonESE"]
+	path = PythonESE
+	url = https://github.com/DeMaCS-UNICAL/PythonESE.git
+[submodule "LoIDE-API-Server"]
+	path = LoIDE-API-Server
+	url = https://github.com/DeMaCS-UNICAL/LoIDE-API-Server.git
+[submodule "LoIDE-PWA"]
+	path = LoIDE-PWA
+	url = https://github.com/DeMaCS-UNICAL/LoIDE-PWA.git

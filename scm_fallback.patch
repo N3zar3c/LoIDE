@@ -1,0 +1,9 @@
+diff --git a/pyproject.toml b/pyproject.toml
+index 96893d0..02df559 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -38,3 +38,4 @@ packages = ["embasp_server_executor"]
+ ese-run = 'embasp_server_executor.ese_main:main'
+ 
+ [tool.setuptools_scm]
++fallback_version = "1.1.2"
